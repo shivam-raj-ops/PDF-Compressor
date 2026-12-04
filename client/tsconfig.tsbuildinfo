@@ -1,1 +1,1 @@
-{"root":["./src/app.tsx","./src/main.tsx","./src/api/compressapi.ts","./src/components/dropzone.tsx","./src/components/presetselector.tsx","./src/components/visualdiffmodal.tsx","./src/types/compression.ts"],"version":"5.9.3"}
+{"root":["./src/app.tsx","./src/main.tsx","./src/api/compressapi.ts","./src/components/dropzone.tsx","./src/components/inspectorrail.tsx","./src/components/presetselector.tsx","./src/components/splitinspector.tsx","./src/components/visualdiffmodal.tsx","./src/types/compression.ts"],"version":"5.9.3"}
